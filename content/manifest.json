@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "catalogVersion": "1.0.0",
+  "releaseId": "ga-1.0.0",
+  "expectedCounts": {
+    "easy": 30,
+    "medium": 30,
+    "hard": 30
+  },
+  "packs": [
+    "packs/easy-01.json",
+    "packs/easy-02.json",
+    "packs/easy-03.json",
+    "packs/medium-01.json",
+    "packs/medium-02.json",
+    "packs/medium-03.json",
+    "packs/hard-01.json",
+    "packs/hard-02.json",
+    "packs/hard-03.json"
+  ]
+}

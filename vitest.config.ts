@@ -5,7 +5,8 @@ export default defineConfig({
     include: [
       'tests/unit/**/*.test.ts',
       'tests/property/**/*.test.ts',
-      'tests/integration/**/*.test.ts'
+      'tests/integration/**/*.test.ts',
+      'tests/content/**/*.test.ts'
     ],
     exclude: ['tests/e2e/**'],
     environment: 'node',

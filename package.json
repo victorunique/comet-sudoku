@@ -12,7 +12,7 @@
     "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "test:unit": "vitest run --coverage",
+    "test:unit": "vitest run tests/unit tests/property tests/integration --coverage",
     "test:content": "vitest run tests/content",
     "test:integration": "vitest run tests/integration",
     "test:mutation": "stryker run",

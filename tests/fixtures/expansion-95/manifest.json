@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "catalogVersion": "1.1.0-test",
+  "releaseId": "test-95",
+  "expectedCounts": {
+    "easy": 35,
+    "medium": 30,
+    "hard": 30
+  },
+  "packs": [
+    "../../../content/packs/easy-01.json",
+    "../../../content/packs/easy-02.json",
+    "../../../content/packs/easy-03.json",
+    "../../../content/packs/medium-01.json",
+    "../../../content/packs/medium-02.json",
+    "../../../content/packs/medium-03.json",
+    "../../../content/packs/hard-01.json",
+    "../../../content/packs/hard-02.json",
+    "../../../content/packs/hard-03.json",
+    "./easy-04.json"
+  ]
+}

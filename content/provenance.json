@@ -1,0 +1,368 @@
+{
+  "generator": "tools/content/generate.ts",
+  "version": "1.0.0",
+  "license": "original-self-generated",
+  "count": 90,
+  "records": [
+    {
+      "id": "cs-000001",
+      "sourceRef": "gen:comet-v1:easy:seed=10001:g=52"
+    },
+    {
+      "id": "cs-000002",
+      "sourceRef": "gen:comet-v1:easy:seed=10002:g=42"
+    },
+    {
+      "id": "cs-000003",
+      "sourceRef": "gen:comet-v1:easy:seed=10003:g=54"
+    },
+    {
+      "id": "cs-000004",
+      "sourceRef": "gen:comet-v1:easy:seed=10004:g=42"
+    },
+    {
+      "id": "cs-000005",
+      "sourceRef": "gen:comet-v1:easy:seed=10005:g=53"
+    },
+    {
+      "id": "cs-000006",
+      "sourceRef": "gen:comet-v1:easy:seed=10006:g=51"
+    },
+    {
+      "id": "cs-000007",
+      "sourceRef": "gen:comet-v1:easy:seed=10007:g=49"
+    },
+    {
+      "id": "cs-000008",
+      "sourceRef": "gen:comet-v1:easy:seed=10008:g=53"
+    },
+    {
+      "id": "cs-000009",
+      "sourceRef": "gen:comet-v1:easy:seed=10009:g=51"
+    },
+    {
+      "id": "cs-000010",
+      "sourceRef": "gen:comet-v1:easy:seed=10010:g=42"
+    },
+    {
+      "id": "cs-000011",
+      "sourceRef": "gen:comet-v1:easy:seed=10011:g=50"
+    },
+    {
+      "id": "cs-000012",
+      "sourceRef": "gen:comet-v1:easy:seed=10012:g=51"
+    },
+    {
+      "id": "cs-000013",
+      "sourceRef": "gen:comet-v1:easy:seed=10013:g=47"
+    },
+    {
+      "id": "cs-000014",
+      "sourceRef": "gen:comet-v1:easy:seed=10014:g=43"
+    },
+    {
+      "id": "cs-000015",
+      "sourceRef": "gen:comet-v1:easy:seed=10015:g=44"
+    },
+    {
+      "id": "cs-000016",
+      "sourceRef": "gen:comet-v1:easy:seed=10016:g=45"
+    },
+    {
+      "id": "cs-000017",
+      "sourceRef": "gen:comet-v1:easy:seed=10017:g=48"
+    },
+    {
+      "id": "cs-000018",
+      "sourceRef": "gen:comet-v1:easy:seed=10018:g=42"
+    },
+    {
+      "id": "cs-000019",
+      "sourceRef": "gen:comet-v1:easy:seed=10019:g=47"
+    },
+    {
+      "id": "cs-000020",
+      "sourceRef": "gen:comet-v1:easy:seed=10020:g=46"
+    },
+    {
+      "id": "cs-000021",
+      "sourceRef": "gen:comet-v1:easy:seed=10021:g=47"
+    },
+    {
+      "id": "cs-000022",
+      "sourceRef": "gen:comet-v1:easy:seed=10022:g=49"
+    },
+    {
+      "id": "cs-000023",
+      "sourceRef": "gen:comet-v1:easy:seed=10023:g=54"
+    },
+    {
+      "id": "cs-000024",
+      "sourceRef": "gen:comet-v1:easy:seed=10024:g=52"
+    },
+    {
+      "id": "cs-000025",
+      "sourceRef": "gen:comet-v1:easy:seed=10025:g=43"
+    },
+    {
+      "id": "cs-000026",
+      "sourceRef": "gen:comet-v1:easy:seed=10026:g=46"
+    },
+    {
+      "id": "cs-000027",
+      "sourceRef": "gen:comet-v1:easy:seed=10027:g=43"
+    },
+    {
+      "id": "cs-000028",
+      "sourceRef": "gen:comet-v1:easy:seed=10028:g=45"
+    },
+    {
+      "id": "cs-000029",
+      "sourceRef": "gen:comet-v1:easy:seed=10029:g=51"
+    },
+    {
+      "id": "cs-000030",
+      "sourceRef": "gen:comet-v1:easy:seed=10030:g=47"
+    },
+    {
+      "id": "cs-000031",
+      "sourceRef": "gen:comet-v1:medium:seed=200003:g=33"
+    },
+    {
+      "id": "cs-000032",
+      "sourceRef": "gen:comet-v1:medium:seed=200008:g=39"
+    },
+    {
+      "id": "cs-000033",
+      "sourceRef": "gen:comet-v1:medium:seed=200017:g=34"
+    },
+    {
+      "id": "cs-000034",
+      "sourceRef": "gen:comet-v1:medium:seed=200026:g=34"
+    },
+    {
+      "id": "cs-000035",
+      "sourceRef": "gen:comet-v1:medium:seed=200032:g=33"
+    },
+    {
+      "id": "cs-000036",
+      "sourceRef": "gen:comet-v1:medium:seed=200042:g=33"
+    },
+    {
+      "id": "cs-000037",
+      "sourceRef": "gen:comet-v1:medium:seed=200055:g=36"
+    },
+    {
+      "id": "cs-000038",
+      "sourceRef": "gen:comet-v1:medium:seed=200061:g=35"
+    },
+    {
+      "id": "cs-000039",
+      "sourceRef": "gen:comet-v1:medium:seed=200062:g=33"
+    },
+    {
+      "id": "cs-000040",
+      "sourceRef": "gen:comet-v1:medium:seed=200063:g=33"
+    },
+    {
+      "id": "cs-000041",
+      "sourceRef": "gen:comet-v1:medium:seed=200073:g=35"
+    },
+    {
+      "id": "cs-000042",
+      "sourceRef": "gen:comet-v1:medium:seed=200076:g=35"
+    },
+    {
+      "id": "cs-000043",
+      "sourceRef": "gen:comet-v1:medium:seed=200079:g=38"
+    },
+    {
+      "id": "cs-000044",
+      "sourceRef": "gen:comet-v1:medium:seed=200081:g=39"
+    },
+    {
+      "id": "cs-000045",
+      "sourceRef": "gen:comet-v1:medium:seed=200084:g=34"
+    },
+    {
+      "id": "cs-000046",
+      "sourceRef": "gen:comet-v1:medium:seed=200090:g=34"
+    },
+    {
+      "id": "cs-000047",
+      "sourceRef": "gen:comet-v1:medium:seed=200092:g=35"
+    },
+    {
+      "id": "cs-000048",
+      "sourceRef": "gen:comet-v1:medium:seed=200095:g=35"
+    },
+    {
+      "id": "cs-000049",
+      "sourceRef": "gen:comet-v1:medium:seed=200098:g=34"
+    },
+    {
+      "id": "cs-000050",
+      "sourceRef": "gen:comet-v1:medium:seed=200109:g=34"
+    },
+    {
+      "id": "cs-000051",
+      "sourceRef": "gen:comet-v1:medium:seed=200112:g=35"
+    },
+    {
+      "id": "cs-000052",
+      "sourceRef": "gen:comet-v1:medium:seed=200130:g=33"
+    },
+    {
+      "id": "cs-000053",
+      "sourceRef": "gen:comet-v1:medium:seed=200133:g=33"
+    },
+    {
+      "id": "cs-000054",
+      "sourceRef": "gen:comet-v1:medium:seed=200140:g=33"
+    },
+    {
+      "id": "cs-000055",
+      "sourceRef": "gen:comet-v1:medium:seed=200142:g=35"
+    },
+    {
+      "id": "cs-000056",
+      "sourceRef": "gen:comet-v1:medium:seed=200152:g=33"
+    },
+    {
+      "id": "cs-000057",
+      "sourceRef": "gen:comet-v1:medium:seed=200154:g=34"
+    },
+    {
+      "id": "cs-000058",
+      "sourceRef": "gen:comet-v1:medium:seed=200157:g=33"
+    },
+    {
+      "id": "cs-000059",
+      "sourceRef": "gen:comet-v1:medium:seed=200163:g=34"
+    },
+    {
+      "id": "cs-000060",
+      "sourceRef": "gen:comet-v1:medium:seed=200175:g=34"
+    },
+    {
+      "id": "cs-000061",
+      "sourceRef": "gen:comet-v1:hard:seed=500027:g=28"
+    },
+    {
+      "id": "cs-000062",
+      "sourceRef": "gen:comet-v1:hard:seed=500049:g=26"
+    },
+    {
+      "id": "cs-000063",
+      "sourceRef": "gen:comet-v1:hard:seed=500089:g=27"
+    },
+    {
+      "id": "cs-000064",
+      "sourceRef": "gen:comet-v1:hard:seed=500104:g=26"
+    },
+    {
+      "id": "cs-000065",
+      "sourceRef": "gen:comet-v1:hard:seed=500159:g=27"
+    },
+    {
+      "id": "cs-000066",
+      "sourceRef": "gen:comet-v1:hard:seed=500161:g=29"
+    },
+    {
+      "id": "cs-000067",
+      "sourceRef": "gen:comet-v1:hard:seed=500168:g=29"
+    },
+    {
+      "id": "cs-000068",
+      "sourceRef": "gen:comet-v1:hard:seed=500195:g=30"
+    },
+    {
+      "id": "cs-000069",
+      "sourceRef": "gen:comet-v1:hard:seed=500217:g=28"
+    },
+    {
+      "id": "cs-000070",
+      "sourceRef": "gen:comet-v1:hard:seed=500231:g=30"
+    },
+    {
+      "id": "cs-000071",
+      "sourceRef": "gen:comet-v1:hard:seed=500274:g=29"
+    },
+    {
+      "id": "cs-000072",
+      "sourceRef": "gen:comet-v1:hard:seed=500280:g=26"
+    },
+    {
+      "id": "cs-000073",
+      "sourceRef": "gen:comet-v1:hard:seed=500285:g=26"
+    },
+    {
+      "id": "cs-000074",
+      "sourceRef": "gen:comet-v1:hard:seed=500286:g=27"
+    },
+    {
+      "id": "cs-000075",
+      "sourceRef": "gen:comet-v1:hard:seed=500311:g=29"
+    },
+    {
+      "id": "cs-000076",
+      "sourceRef": "gen:comet-v1:hard:seed=500328:g=26"
+    },
+    {
+      "id": "cs-000077",
+      "sourceRef": "gen:comet-v1:hard:seed=500336:g=29"
+    },
+    {
+      "id": "cs-000078",
+      "sourceRef": "gen:comet-v1:hard:seed=500356:g=27"
+    },
+    {
+      "id": "cs-000079",
+      "sourceRef": "gen:comet-v1:hard:seed=500360:g=26"
+    },
+    {
+      "id": "cs-000080",
+      "sourceRef": "gen:comet-v1:hard:seed=500378:g=26"
+    },
+    {
+      "id": "cs-000081",
+      "sourceRef": "gen:comet-v1:hard:seed=500411:g=26"
+    },
+    {
+      "id": "cs-000082",
+      "sourceRef": "gen:comet-v1:hard:seed=500418:g=27"
+    },
+    {
+      "id": "cs-000083",
+      "sourceRef": "gen:comet-v1:hard:seed=500426:g=26"
+    },
+    {
+      "id": "cs-000084",
+      "sourceRef": "gen:comet-v1:hard:seed=500458:g=28"
+    },
+    {
+      "id": "cs-000085",
+      "sourceRef": "gen:comet-v1:hard:seed=500474:g=30"
+    },
+    {
+      "id": "cs-000086",
+      "sourceRef": "gen:comet-v1:hard:seed=500478:g=26"
+    },
+    {
+      "id": "cs-000087",
+      "sourceRef": "gen:comet-v1:hard:seed=500510:g=26"
+    },
+    {
+      "id": "cs-000088",
+      "sourceRef": "gen:comet-v1:hard:seed=500523:g=26"
+    },
+    {
+      "id": "cs-000089",
+      "sourceRef": "gen:comet-v1:hard:seed=500528:g=26"
+    },
+    {
+      "id": "cs-000090",
+      "sourceRef": "gen:comet-v1:hard:seed=500540:g=26"
+    }
+  ]
+}
