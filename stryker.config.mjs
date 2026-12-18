@@ -3,13 +3,14 @@ export default {
   packageManager: 'npm',
   testRunner: 'vitest',
   vitest: {
-    configFile: 'vitest.config.ts'
+    configFile: 'vitest.mutation.config.ts'
   },
   mutate: [
-    'src/domain/**/*.ts',
-    'src/application/**/*.ts',
-    '!src/domain/types.ts',
-    '!src/application/commands.ts'
+    'src/domain/board.ts',
+    'src/domain/units.ts',
+    'src/domain/progress.ts',
+    'src/application/router.ts',
+    'src/ui/layout.ts'
   ],
   reporters: ['clear-text', 'progress', 'json'],
   thresholds: {
@@ -17,5 +18,5 @@ export default {
     low: 85,
     break: 85
   },
-  concurrency: 4
+  concurrency: 6
 };

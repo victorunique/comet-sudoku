@@ -132,11 +132,13 @@ button:focus-visible, [role="gridcell"]:focus-visible {
   line-height: 0.95;
   margin: 0;
 }
+.icon-comet { flex-shrink: 0; }
 .wordmark-comet {
   font-size: clamp(2.5rem, 11vw, 4.2rem);
   font-weight: 700;
   color: #FFFFFF;
-  -webkit-text-stroke: 2.5px #202049;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 5px #202049;
   text-shadow: 0 4px 0 #202049;
 }
 .wordmark-sudoku {
@@ -290,6 +292,7 @@ button:focus-visible, [role="gridcell"]:focus-visible {
 
 /* 9x9 Sudoku Board */
 .sudoku-grid {
+  box-sizing: content-box;
   position: relative;
   display: grid;
   grid-template-columns: repeat(9, 1fr);
