@@ -68,11 +68,11 @@ function buildHighlights(state: AppState): CellHighlightSets {
   return hl;
 }
 
-function renderCellNotes(el: HTMLButtonElement, mask: number, noteFontPx: number): void {
+function renderCellNotes(el: HTMLButtonElement, mask: number): void {
   let html = '<span class="cell-notes">';
   for (let d = 1; d <= 9; d++) {
     const show = (mask & digitBit(d)) !== 0 ? String(d) : '';
-    html += `<span class="note-slot" style="font-size:${noteFontPx}px">${show}</span>`;
+    html += `<span class="note-slot">${show}</span>`;
   }
   html += '</span>';
   el.innerHTML = html;
@@ -184,11 +184,11 @@ export class BoardView {
     return classes.join(' ');
   }
 
-  private renderCellContent(cellEl: HTMLButtonElement, val: number, noteMask: number, cellSize: number): void {
+  private renderCellContent(cellEl: HTMLButtonElement, val: number, noteMask: number): void {
     if (val !== 0) {
-      cellEl.innerHTML = `<span class="cell-digit" style="font-size:${Math.max(18, Math.round(cellSize * 0.58))}px">${val}</span>`;
+      cellEl.innerHTML = `<span class="cell-digit">${val}</span>`;
     } else if (noteMask !== 0) {
-      renderCellNotes(cellEl, noteMask, Math.max(9, Math.round(cellSize * 0.27)));
+      renderCellNotes(cellEl, noteMask);
     } else {
       cellEl.textContent = '';
     }
@@ -198,8 +198,7 @@ export class BoardView {
     cellEl: HTMLButtonElement,
     idx: number,
     state: AppState,
-    hl: CellHighlightSets,
-    cellSize: number
+    hl: CellHighlightSets
   ): void {
     const { level, attempt, inspection, selected } = state.session;
     if (!level || !attempt || !inspection) return;
@@ -212,17 +211,16 @@ export class BoardView {
     cellEl.setAttribute('aria-readonly', isGiven ? 'true' : 'false');
     cellEl.setAttribute('aria-selected', isSelected ? 'true' : 'false');
     cellEl.setAttribute('aria-label', formatCellAriaLabel(idx, val, isGiven, noteMask, hl.conflicts.has(idx)));
-    this.renderCellContent(cellEl, val, noteMask, cellSize);
+    this.renderCellContent(cellEl, val, noteMask);
   }
 
   render(state: AppState & { progress: ProgressSummary }, boardSize: number): void {
     this.root.style.width = `${boardSize}px`;
     this.root.style.height = `${boardSize}px`;
     const hl = buildHighlights(state);
-    const cellSize = boardSize / 9;
     for (let i = 0; i < 81; i++) {
       const cellEl = this.cells[i];
-      if (cellEl) this.updateSingleCell(cellEl, i, state, hl, cellSize);
+      if (cellEl) this.updateSingleCell(cellEl, i, state, hl);
     }
   }
 }

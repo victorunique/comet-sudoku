@@ -152,8 +152,7 @@ function buildWinActions(state: FullState, dispatch: (c: Command) => void): HTML
   const level = state.session.level;
   const info = level ? state.progress.levels.get(level.id) : undefined;
   const actions = document.createElement('div');
-  actions.className = 'home-actions';
-  actions.style.margin = '0 auto';
+  actions.className = 'home-actions modal-actions-center';
   if (info?.nextLevelId) {
     const nextBtn = document.createElement('button');
     nextBtn.type = 'button';
@@ -183,7 +182,7 @@ function renderWinModal(state: FullState, dispatch: (c: Command) => void): HTMLE
   const { heading, sub } = buildWinTitleAndSub(state);
   const { backdrop, card } = createBackdrop(() => dispatch({ type: 'NAVIGATE', route: { view: 'levels' } }), heading);
   const head = document.createElement('div');
-  head.style.textAlign = 'center';
+  head.className = 'win-head';
   head.innerHTML = `${svgComet(72)}<h2 class="modal-title">${heading}</h2><p class="home-tagline">${sub}</p>`;
   card.append(head, buildWinStarWindow(state));
 

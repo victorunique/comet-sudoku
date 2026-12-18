@@ -58,8 +58,7 @@ function buildTopbar(state: FullState, dispatch: (c: Command) => void, layout: L
   title.textContent = level && difficulty ? levelTitle(difficulty, level.ordinal) : COPY.appTitle;
 
   const right = document.createElement('div');
-  right.style.display = 'flex';
-  right.style.gap = '8px';
+  right.className = 'topbar-actions';
   if (layout.mode === 'regular-dual') {
     right.appendChild(makeIconBtn(COPY.levels, svgMap(), () => dispatch({ type: 'NAVIGATE', route: { view: 'levels' } })));
   }

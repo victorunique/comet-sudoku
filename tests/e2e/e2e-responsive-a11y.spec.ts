@@ -72,4 +72,37 @@ test.describe('Responsive viewports, accessibility & visual audit (UX-09..UX-11)
     await page.reload();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
   });
+
+  test('enforces production CSP (style-src self) with zero violations and large bold cell digits', async ({ page }) => {
+    const cspErrors: string[] = [];
+    page.on('console', (msg) => {
+      if (msg.type() === 'error' && msg.text().toLowerCase().includes('content security policy')) {
+        cspErrors.push(msg.text());
+      }
+    });
+
+    await page.route('**/*', async (route) => {
+      const response = await route.fetch();
+      await route.fulfill({
+        response,
+        headers: {
+          ...response.headers(),
+          'Content-Security-Policy':
+            "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; font-src 'self'"
+        }
+      });
+    });
+
+    await page.setViewportSize({ width: 1366, height: 768 });
+    await page.goto('/#/play/cs-000001');
+    await page.getByRole('button', { name: 'Skip' }).click();
+
+    const digitStyle = await page.locator('.cell-digit').first().evaluate((el) => {
+      const cs = getComputedStyle(el);
+      return { fontSize: parseFloat(cs.fontSize), fontWeight: Number(cs.fontWeight) };
+    });
+    expect(digitStyle.fontSize).toBeGreaterThanOrEqual(36);
+    expect(digitStyle.fontWeight).toBeGreaterThanOrEqual(800);
+    expect(cspErrors).toEqual([]);
+  });
 });
