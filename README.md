@@ -56,4 +56,27 @@ npm run test:e2e
 
 ## Deployment (Cloudflare Workers Static Assets)
 
-Static assets are built into `dist/` with `public/_headers` (CSP and immutable asset caching). Configure your Cloudflare custom domain from `deploy/wrangler.template.jsonc` and deploy via Wrangler after verifying preview and rollback drills.
+- **Production URL**: `https://sudoku.maxithome.com`
+- **Cloudflare Config**: Root [wrangler.jsonc](./wrangler.jsonc) binds `sudoku.maxithome.com` as a Cloudflare Custom Domain with `workers_dev: false`, `preview_urls: false`, and static assets served from `./dist`.
+- **Security & Caching Headers**: `public/_headers` is copied into `dist/_headers` during `npm run build` and automatically applied by Cloudflare Static Assets (strict CSP + immutable caching for `/assets/*` and `/packs/*`).
+
+### Automatic Deployment via Cloudflare Git Integration
+
+Connect `https://github.com/victorunique/comet-sudoku.git` in the Cloudflare Dashboard (Workers & Pages -> Create -> Workers -> Import a repository):
+
+- **Production branch**: `main`
+- **Build command**: `npm run build`
+- **Deploy command**: `npx wrangler deploy`
+- **Build output / Assets directory**: `dist` (also configured in `wrangler.jsonc`)
+- **Environment variable**: `NODE_VERSION=24`
+
+Every push to `main` automatically builds `dist/` and deploys to `https://sudoku.maxithome.com`.
+
+### Manual Wrangler Commands
+
+```bash
+npm run build
+npm run check:dist
+npx wrangler deploy
+npx wrangler rollback
+```

@@ -1,5 +1,5 @@
 {
-  // Template for Cloudflare Workers Static Assets (replace pattern with your production domain before deploy)
+  // Reference template for Cloudflare Workers Static Assets (production config lives in root wrangler.jsonc)
   "name": "comet-sudoku",
   "compatibility_date": "2026-12-18",
   "workers_dev": false,
@@ -9,7 +9,7 @@
   },
   "routes": [
     {
-      "pattern": "sudoku.example.com",
+      "pattern": "sudoku.maxithome.com",
       "custom_domain": true
     }
   ]

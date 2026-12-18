@@ -24,7 +24,7 @@
 | 游戏标题 | Comet Sudoku |
 | GitHub 仓库 | `<owner>/comet-sudoku` |
 | Cloudflare 生产应用 | `comet-sudoku` |
-| 正式访问地址示例 | `https://sudoku.example.com`，实际使用项目所有者指定的域名 |
+| 正式访问地址 | `https://sudoku.maxithome.com` |
 
 名称为推荐方案，尚未核实目标账户中的可用性。示例域名仅用于说明地址形式。正式发布前须确认最终名称、目标账户内的标识可用性和完整生产主机名。
 

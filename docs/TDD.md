@@ -5,7 +5,7 @@
 | 目标版本 | 1.0 GA，面向公众正式发布 |
 | 设计基线 | [PRD.md](./PRD.md)（2026 年 12 月 18 日版），覆盖 GA-01 至 GA-10 |
 | 文档 | `TDD.md`，UTF-8，GitHub Flavoured Markdown，2026 年 12 月 18 日评审稿 |
-| 产品与工程标识 | 沿用推荐名 Comet Sudoku 和 `comet-sudoku`，生产主机名待指定 |
+| 产品与工程标识 | Comet Sudoku / `comet-sudoku`，生产主机名 `sudoku.maxithome.com` |
 | 适用读者 | 产品、前端开发、题库维护、测试与发布负责人 |
 | 交付边界 | 本文定义可实施的正式版设计与验收方法。附录含算法实验记录。尚未建库、交付 90 道正式题、部署或完成产品验收。 |
 
@@ -556,7 +556,7 @@ sequenceDiagram
   },
   "routes": [
     {
-      "pattern": "sudoku.example.com",
+      "pattern": "sudoku.maxithome.com",
       "custom_domain": true
     }
   ]
